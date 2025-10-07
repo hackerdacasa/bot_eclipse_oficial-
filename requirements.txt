@@ -1,0 +1,12 @@
+requests
+websocket-client
+numpy
+colorama
+pandas
+scikit-learn
+matplotlib
+ta
+pyttsx3
+flask
+discord-py
+bcrypt

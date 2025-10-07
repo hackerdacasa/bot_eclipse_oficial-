@@ -1,0 +1,19 @@
+version = 1
+requires-python = ">=3.11"
+
+[[package]]
+name = "iqoptionapi"
+version = "0.5"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/47/e5/9d7ecf1c519b7ae587ffad7ff6c26b0cbf0eef54ecc19ea5d6188a7d15f6/iqoptionapi-0.5.tar.gz", hash = "sha256:7c24146400b67122bf4a18df89ca17de2033148708d6169137bcd0d99ba932b3", size = 7053 }
+
+[[package]]
+name = "python-template"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "iqoptionapi" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "iqoptionapi", specifier = ">=0.5" }]
